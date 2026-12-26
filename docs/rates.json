@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T18:02:28Z",
+  "base": "TRY",
+  "sources": {
+    "fx": "TCMB + exchange-api",
+    "metals": "exchange-api (XAU/XAG)"
+  },
+  "metals": {
+    "gold24kGram": 6028.29,
+    "silverGram": 70.54
+  },
+  "currencies": {
+    "USD": 51.5492,
+    "EUR": 55.1722,
+    "CHF": 59.8814,
+    "GBP": 66.0705,
+    "JPY": 0.3193,
+    "SAR": 13.7387,
+    "AUD": 33.7015,
+    "CAD": 35.9915,
+    "RUB": 0.632,
+    "AZN": 30.4927,
+    "CNY": 7.7575,
+    "RON": 10.3729,
+    "AED": 14.1142,
+    "BGN": 28.4603,
+    "KWD": 167.1641
+  }
+}
