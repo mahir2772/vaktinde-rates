@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:43:27Z",
+  "updatedAt": "2026-12-27T13:03:23Z",
   "base": "TRY",
   "sources": {
     "fx": "TCMB + exchange-api",
     "metals": "exchange-api (XAU/XAG)"
   },
   "metals": {
-    "gold24kGram": 6028.29,
+    "gold24kGram": 6041.35,
     "silverGram": 70.54
   },
   "currencies": {
@@ -24,7 +24,7 @@
     "CNY": 7.7575,
     "RON": 10.3729,
     "AED": 14.1142,
-    "BGN": 28.4603,
+    "BGN": 28.3112,
     "KWD": 167.1641
   }
 }
