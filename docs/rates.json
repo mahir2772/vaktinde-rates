@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:25:36Z",
+  "updatedAt": "2026-12-29T01:47:46Z",
   "base": "TRY",
   "sources": {
     "fx": "TCMB + exchange-api",
@@ -8,7 +8,7 @@
   },
   "metals": {
     "gold24kGram": 5982.29,
-    "silverGram": 70.48
+    "silverGram": 69.58
   },
   "currencies": {
     "USD": 51.6504,
