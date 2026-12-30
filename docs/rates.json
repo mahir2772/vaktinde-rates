@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T23:29:26Z",
+  "updatedAt": "2026-12-30T14:09:12Z",
   "base": "TRY",
   "sources": {
     "fx": "TCMB + exchange-api",
     "metals": "exchange-api (XAU/XAG)"
   },
   "metals": {
-    "gold24kGram": 6008.94,
-    "silverGram": 70.53
+    "gold24kGram": 5926.52,
+    "silverGram": 68.96
   },
   "currencies": {
-    "USD": 51.6761,
-    "EUR": 55.1496,
-    "CHF": 59.8507,
-    "GBP": 66.1809,
-    "JPY": 0.3183,
-    "SAR": 13.7696,
-    "AUD": 33.7581,
-    "CAD": 36.02,
-    "RUB": 0.6321,
-    "AZN": 30.5678,
-    "CNY": 7.7878,
-    "RON": 10.3661,
-    "AED": 14.1483,
-    "BGN": 28.1776,
-    "KWD": 167.5216
+    "USD": 51.701,
+    "EUR": 54.8758,
+    "CHF": 59.7099,
+    "GBP": 65.8464,
+    "JPY": 0.319,
+    "SAR": 13.7774,
+    "AUD": 33.5982,
+    "CAD": 35.879,
+    "RUB": 0.626,
+    "AZN": 30.5825,
+    "CNY": 7.8033,
+    "RON": 10.3153,
+    "AED": 14.1555,
+    "BGN": 28.093,
+    "KWD": 167.5213
   }
 }
